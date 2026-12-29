@@ -1,0 +1,33 @@
+<variant
+    name="smsSyncRelease"
+    useSupportLibraryVectorDrawables="true"
+    package="com.rupeeledger.app"
+    minSdkVersion="26"
+    targetSdkVersion="36"
+    shrinking="true"
+    mergedManifest="build\intermediates\merged_manifest\smsSyncRelease\processSmsSyncReleaseMainManifest\AndroidManifest.xml"
+    manifestMergeReport="build\outputs\logs\manifest-merger-smsSync-release-report.txt"
+    proguardFiles="build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.7.3;proguard-rules.pro"
+    partialResultsDir="build\intermediates\lint_vital_partial_results\smsSyncRelease\lintVitalAnalyzeSmsSyncRelease\out">
+  <buildFeatures
+      namespacing="REQUIRED"/>
+  <sourceProviders>
+    <sourceProvider
+        manifests="src\main\AndroidManifest.xml;src\smsSync\AndroidManifest.xml"
+        javaDirectories="src\main\java;src\smsSync\java;src\release\java;src\smsSyncRelease\java;src\main\kotlin;src\smsSync\kotlin;src\release\kotlin;src\smsSyncRelease\kotlin"
+        resDirectories="src\main\res;src\smsSync\res;src\release\res;src\smsSyncRelease\res"
+        assetsDirectories="src\main\assets;src\smsSync\assets;src\release\assets;src\smsSyncRelease\assets"/>
+  </sourceProviders>
+  <testSourceProviders>
+  </testSourceProviders>
+  <testFixturesSourceProviders>
+  </testFixturesSourceProviders>
+  <artifact
+      classOutputs="build\intermediates\javac\smsSyncRelease\compileSmsSyncReleaseJavaWithJavac\classes;build\tmp\kotlin-classes\smsSyncRelease;build\kotlinToolingMetadata;build\intermediates\hilt\component_classes\smsSyncRelease;build\generated\ksp\smsSyncRelease\resources;build\intermediates\compile_and_runtime_not_namespaced_r_class_jar\smsSyncRelease\processSmsSyncReleaseResources\R.jar"
+      type="MAIN"
+      applicationId="com.rupeeledger.app"
+      generatedSourceFolders="build\generated\ksp\smsSyncRelease\java;build\generated\ksp\smsSyncRelease\kotlin;build\generated\ap_generated_sources\smsSyncRelease\out;build\generated\source\buildConfig\smsSync\release"
+      generatedResourceFolders="build\generated\res\resValues\smsSync\release"
+      desugaredMethodsFiles="C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\250b02434b2102e9fb73504cfc27af5f\transformed\D8BackportedDesugaredMethods.txt">
+  </artifact>
+</variant>

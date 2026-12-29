@@ -1,0 +1,4 @@
+#Tue Dec 29 17:59:31 IST 2026
+base.0=D\:\\Figma\\app\\build\\intermediates\\dex\\smsSyncRelease\\minifySmsSyncReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

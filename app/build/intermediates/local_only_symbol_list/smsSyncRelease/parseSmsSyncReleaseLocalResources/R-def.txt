@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_google_g
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable splash_icon
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string export_share_title
+style Theme.Kharcha
+style Theme.Kharcha.Starting
+xml data_extraction_rules
+xml file_paths

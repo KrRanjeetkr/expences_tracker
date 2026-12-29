@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rupeeledger.app-mergeSmsSyncReleaseResources-72:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\53d71c7b548a40d8ecbe6cc0b5bb1246\\transformed\\appcompat-1.7.0\\res\\values-ldltr-v21\\values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

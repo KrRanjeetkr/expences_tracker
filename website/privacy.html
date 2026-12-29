@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Kharcha</title>
+<meta name="description" content="How the Kharcha expense tracker handles your data: stored on your phone, backed up only to your own Google Drive.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Kharcha</a>
+  <nav><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+</header>
+
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: 29 December 2026</p>
+
+  <p class="lead">Kharcha is an expense tracker. Your entries live on your phone. If you sign in with Google, a copy is kept in your own Google Drive so you can get it back on a new phone. We don't run servers that store your data, we don't sell it, and we don't show ads.</p>
+
+  <p>This policy explains what the Kharcha Android app (package name <code>com.rupeeledger.app</code>) collects, where it is kept, and the choices you have. "We" means [YOUR NAME OR COMPANY], the developer of Kharcha.</p>
+
+  <h2>1. The short version</h2>
+  <ul>
+    <li>Everything you enter is saved in a database on your phone first. The app works offline.</li>
+    <li>When you sign in with Google, Kharcha gets your name and email address, and permission to use a private, hidden folder in your Google Drive that only Kharcha can see. It cannot see, open or change any of your other Drive files.</li>
+    <li>Your backup goes from your phone straight to your Google Drive. It never passes through a server of ours.</li>
+    <li>No advertising, no analytics or tracking tools, and no selling or sharing of your data.</li>
+  </ul>
+
+  <h2>2. What Kharcha collects</h2>
+  <h3>Information you enter</h3>
+  <p>Expenses and income (amount, category, title, date, payment method, note), monthly and category budgets, recurring payments, and your settings such as your display name, monthly budget, reminder time and app-lock choice.</p>
+
+  <h3>Google account information</h3>
+  <p>When you choose "Continue with Google", Google shares your <strong>name</strong> and <strong>email address</strong> with Kharcha. They are used to show who is signed in, to label your backup and to keep backups going to the right account. Kharcha never sees your Google password.</p>
+
+  <h3>Bank SMS (only if you allow it)</h3>
+  <p>Kharcha can read bank, card and UPI transaction SMS so you don't have to type your payments in. Before Android asks for the SMS permission, Kharcha shows a screen explaining what it reads and why. You can say no and still use every other feature, and you can turn the permission off at any time in your phone's settings.</p>
+  <ul>
+    <li>Kharcha only reads SMS that arrive <strong>on or after the day you install the app</strong>. Older messages are never read.</li>
+    <li>Messages are read and understood <strong>on your phone</strong>. They are never uploaded to us.</li>
+    <li>Messages that aren't bank or UPI transactions are skipped and not stored.</li>
+    <li>From a transaction SMS, Kharcha keeps only: the merchant or sender name, amount, date and time, bank name, the last four digits of the account, the UPI ID and the transaction reference number. The full SMS text is not stored. A one-way fingerprint (hash) of the message is kept so the same SMS isn't added twice.</li>
+    <li>A transaction SMS that arrives while you use Kharcha is added straight away and shown in a notification. When Kharcha checks your inbox for messages it missed, you review them before they are saved. You can edit or delete any entry later.</li>
+    <li>Paying a credit card bill is skipped, so the same spending isn't counted twice.</li>
+  </ul>
+
+  <h3>Receipt photos</h3>
+  <p>If you attach a receipt photo, a resized copy is saved in Kharcha's private storage on your phone. Receipt photos are <strong>not</strong> uploaded to Google Drive and stay on your phone.</p>
+
+  <h3>Device permissions</h3>
+  <ul>
+    <li><strong>Notifications:</strong> for your daily reminder and new-transaction alerts.</li>
+    <li><strong>Fingerprint or face unlock:</strong> for the optional app lock. This is handled by Android; Kharcha never receives your fingerprint or face data.</li>
+    <li><strong>Internet:</strong> only to sign in with Google and to back up to, or restore from, your Google Drive.</li>
+  </ul>
+
+  <h2>3. Where your data is stored</h2>
+  <ul>
+    <li><strong>On your phone:</strong> in Kharcha's private app storage, which other apps cannot read. Android's own cloud backup is turned off for Kharcha.</li>
+    <li><strong>In your Google Drive (if you are signed in):</strong> a single backup file in the hidden "app data" folder of your Drive. It holds your entries, budgets, recurring payments and settings. It does not include receipt photos or SMS text. Your backup is protected by your Google account and by <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>. We cannot access it.</li>
+  </ul>
+
+  <h2>4. How your data is used</h2>
+  <p>Only to run the app's features: showing your spending, budgets and charts, reminders, adding recurring payments, and backing up and restoring your data. We do not use your data for advertising, profiling or training any model, and we do not sell it or share it with anyone.</p>
+
+  <h2>5. Google API Services: Limited Use</h2>
+  <p>Kharcha's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>Kharcha requests these Google permissions:</p>
+  <ul>
+    <li><code>userinfo.email</code> and <code>userinfo.profile</code>: to know which account is signed in and to show your name and email in the app.</li>
+    <li><code>drive.appdata</code>: to create, read and update Kharcha's own backup file in a hidden folder of your Drive. This permission cannot reach any other file in your Drive.</li>
+  </ul>
+  <p>Data received from Google is used only to provide sign-in and backup inside Kharcha. It is not transferred to anyone else, not used for ads, and no person reads it.</p>
+
+  <h2>6. Keeping or deleting your data</h2>
+  <ul>
+    <li><strong>Delete one entry:</strong> swipe it away in the app.</li>
+    <li><strong>Delete everything on the phone:</strong> Profile → Reset app, or uninstall Kharcha. This also deletes receipt photos.</li>
+    <li><strong>Delete your Drive backup:</strong> open Google Drive on the web → Settings → Manage apps → Kharcha → Options → Delete hidden app data.</li>
+    <li><strong>Stop backups:</strong> Profile → Sign out. Your entries stay on the phone and backups stop.</li>
+    <li><strong>Remove Kharcha's access to your Google account:</strong> visit <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a> and remove Kharcha.</li>
+    <li><strong>Export a copy:</strong> Profile → Export as CSV.</li>
+  </ul>
+  <p>Because your data is kept on your phone and in your own Drive, we have no copy to delete. If you need help, contact us at the address below.</p>
+
+  <h2>7. Security</h2>
+  <p>Data on your phone is kept in app-private storage, protected by Android and, if you turn it on, by Kharcha's app lock. Data travelling to Google Drive is sent over encrypted HTTPS connections. No method of storage is perfectly secure, so please keep your phone's screen lock and your Google account password safe.</p>
+
+  <h2>8. Children</h2>
+  <p>Kharcha is not directed at children under 13 and we do not knowingly collect their information.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If this policy changes, we will update it here and change the effective date above. Significant changes will also be mentioned in the app's update notes.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions or requests about your privacy: <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a><br>[YOUR NAME OR COMPANY], [CITY], India</p>
+</main>
+
+<footer class="foot"><p>© 2026 [YOUR NAME OR COMPANY] · <a href="index.html">Kharcha</a> · <a href="privacy.html">Privacy Policy</a></p></footer>
+</body>
+</html>

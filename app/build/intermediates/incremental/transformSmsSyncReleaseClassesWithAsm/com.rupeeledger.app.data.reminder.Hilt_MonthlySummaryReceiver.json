@@ -1,0 +1,1 @@
+{"className":"com.rupeeledger.app.data.reminder.Hilt_MonthlySummaryReceiver","classAnnotations":["dagger.hilt.android.internal.OnReceiveBytecodeInjectionMarker"],"interfaces":[],"superClasses":["android.content.BroadcastReceiver","java.lang.Object"]}

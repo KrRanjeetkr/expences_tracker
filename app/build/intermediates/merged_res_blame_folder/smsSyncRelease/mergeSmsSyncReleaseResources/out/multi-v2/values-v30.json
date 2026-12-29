@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rupeeledger.app-mergeSmsSyncReleaseResources-72:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\6f9257b165cb84ec00a41ff2037eace4\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
