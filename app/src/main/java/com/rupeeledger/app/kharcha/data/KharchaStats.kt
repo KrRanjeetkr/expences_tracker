@@ -125,51 +125,15 @@ object KharchaStats {
         val evenPace = monthlyBudget * (lastDayShown.toDouble() / daysInMonth.toDouble())
         val paceDiff = (evenPace - spent).roundToInt()
 
-        // Daily totals 1..lastDayShown
+        // One bar per day of the month, day 1..lastDayShown.
         val byDay = expenses.groupBy { KharchaFormatters.toLocalDate(it.timestampMillis, zoneId).dayOfMonth }
         val dailyTotals = (1..lastDayShown).map { d -> byDay[d].orEmpty().sumOf { it.amount } }
-        val dailyMax = dailyTotals.maxOrNull() ?: 0.0
-        val dailyMaxDay = if (dailyTotals.isNotEmpty()) {
-            dailyTotals.indexOfFirst { it == dailyMax }.coerceAtLeast(0) + 1
-        } else {
-            1
-        }
-        val yAxisMax = niceRoundUp(dailyMax)
 
-        var running = 0.0
-        val cumulativeSpend = dailyTotals.map {
-            running += it
-            running
-        }
-
-        // Category shares in exact chart order (§3.2), rounded to sum to 100
-        val catSums = KharchaCategory.chartOrder.mapNotNull { cat ->
-            val sum = expenses.filter { it.categoryId == cat.id }.sumOf { it.amount }
-            if (sum > 0.0) cat to sum else null
-        }
-        val categoryShares = computeBalancedShares(catSums, spent)
-        val biggestCategory = catSums.maxByOrNull { it.second }?.first
-
-        // Payment split computed from expenses
-        val paymentRaw = KharchaPaymentMethod.entries.mapNotNull { method ->
-            val list = expenses.filter { it.paymentMethod == method }
-            if (list.isNotEmpty()) Triple(method, list.sumOf { it.amount }, list.size) else null
-        }.sortedByDescending { it.second }
-        val paymentPcts = balancePercentages(paymentRaw.map { it.second }, spent)
-        val paymentSplit = paymentRaw.mapIndexed { idx, (method, amount, count) ->
-            PaymentSplitItem(method = method, amount = amount, pct = paymentPcts.getOrElse(idx) { 0 }, count = count)
-        }
-
-        // Top 5 transaction titles by total spent
-        val topGroups = expenses
-            .groupBy { it.title.trim().ifBlank { it.category.displayName } }
-            .map { (title, list) -> title to list.sumOf { it.amount } }
-            .sortedByDescending { it.second }
-            .take(5)
-        val maxTop = topGroups.firstOrNull()?.second?.takeIf { it > 0.0 } ?: 1.0
-        val topSpends = topGroups.map { (title, amt) ->
-            TopSpendItem(title = title, amount = amt, ratio = (amt / maxTop).toFloat().coerceIn(0f, 1f))
-        }
+        // The repeated chart maths lives in small helpers below, shared with week/year.
+        val bars = barStats(dailyTotals)
+        val catBreakdown = categoryBreakdown(expenses, spent)
+        val paymentSplit = paymentSplitFor(expenses, spent)
+        val topSpends = topSpendsFor(expenses)
 
         // Compare vs previous month by same day
         val prevMonth = month.minusMonths(1)
@@ -186,32 +150,7 @@ object KharchaStats {
         }
         val vsLastMonth = prevCompare?.let { it - spent }
 
-        // 6-month history ending at selected month
-        val months6 = (5 downTo 0).map { month.minusMonths(it.toLong()) }
-        val sixMonthHistory = months6.map { ym ->
-            val ymStr = ym.toString()
-            val txInMonth = allTransactions.filter {
-                YearMonth.from(KharchaFormatters.toLocalDate(it.timestampMillis, zoneId)) == ym
-            }
-            val hist = monthHistory.firstOrNull { it.month == ymStr }
-            val inc = if (txInMonth.isNotEmpty() || ym == month) {
-                txInMonth.filter { it.type == TxType.INCOME }.sumOf { it.amount }
-            } else {
-                hist?.income ?: 0.0
-            }
-            val exp = if (txInMonth.isNotEmpty() || ym == month) {
-                txInMonth.filter { it.type == TxType.EXPENSE }.sumOf { it.amount }
-            } else {
-                hist?.expenses ?: 0.0
-            }
-            MonthFlowPoint(
-                yearMonth = ym,
-                label = KharchaFormatters.formatMonthShort(ym),
-                income = inc,
-                expenses = exp,
-                note = hist?.note
-            )
-        }
+        val sixMonthHistory = sixMonthHistoryEndingAt(month, allTransactions, monthHistory, zoneId)
 
         return MonthStatsSnapshot(
             month = month,
@@ -232,13 +171,13 @@ object KharchaStats {
             paceDiff = paceDiff,
             vsLastMonth = vsLastMonth,
             lastMonthName = KharchaFormatters.formatFullMonth(prevMonth),
-            biggestCategory = biggestCategory,
+            biggestCategory = catBreakdown.biggest,
             dailyTotals = dailyTotals,
-            dailyMax = dailyMax,
-            dailyMaxDay = dailyMaxDay,
-            yAxisMax = yAxisMax,
-            cumulativeSpend = cumulativeSpend,
-            categoryShares = categoryShares,
+            dailyMax = bars.max,
+            dailyMaxDay = bars.maxDay,
+            yAxisMax = bars.yAxisMax,
+            cumulativeSpend = bars.cumulative,
+            categoryShares = catBreakdown.shares,
             paymentSplit = paymentSplit,
             paymentCount = expenses.size,
             topSpends = topSpends,
@@ -387,41 +326,11 @@ object KharchaStats {
         val left = periodBudget - spent
         val isOverBudget = spent > periodBudget && periodBudget > 0.0
 
-        val dailyMax = bucketTotals.maxOrNull() ?: 0.0
-        val dailyMaxDay = if (bucketTotals.isNotEmpty()) {
-            bucketTotals.indexOfFirst { it == dailyMax }.coerceAtLeast(0) + 1
-        } else {
-            1
-        }
-        val yAxisMax = niceRoundUp(dailyMax)
-        var running = 0.0
-        val cumulativeSpend = bucketTotals.map { running += it; running }
-
-        val catSums = KharchaCategory.chartOrder.mapNotNull { cat ->
-            val sum = expenses.filter { it.categoryId == cat.id }.sumOf { it.amount }
-            if (sum > 0.0) cat to sum else null
-        }
-        val categoryShares = computeBalancedShares(catSums, spent)
-        val biggestCategory = catSums.maxByOrNull { it.second }?.first
-
-        val paymentRaw = KharchaPaymentMethod.entries.mapNotNull { method ->
-            val list = expenses.filter { it.paymentMethod == method }
-            if (list.isNotEmpty()) Triple(method, list.sumOf { it.amount }, list.size) else null
-        }.sortedByDescending { it.second }
-        val paymentPcts = balancePercentages(paymentRaw.map { it.second }, spent)
-        val paymentSplit = paymentRaw.mapIndexed { idx, (method, amount, count) ->
-            PaymentSplitItem(method = method, amount = amount, pct = paymentPcts.getOrElse(idx) { 0 }, count = count)
-        }
-
-        val topGroups = expenses
-            .groupBy { it.title.trim().ifBlank { it.category.displayName } }
-            .map { (title, list) -> title to list.sumOf { it.amount } }
-            .sortedByDescending { it.second }
-            .take(5)
-        val maxTop = topGroups.firstOrNull()?.second?.takeIf { it > 0.0 } ?: 1.0
-        val topSpends = topGroups.map { (title, amt) ->
-            TopSpendItem(title = title, amount = amt, ratio = (amt / maxTop).toFloat().coerceIn(0f, 1f))
-        }
+        // Same chart maths as the month view, just over week/year buckets instead of days.
+        val bars = barStats(bucketTotals)
+        val catBreakdown = categoryBreakdown(expenses, spent)
+        val paymentSplit = paymentSplitFor(expenses, spent)
+        val topSpends = topSpendsFor(expenses)
 
         val evenPace = periodBudget * (elapsedBuckets.toDouble() / totalBuckets.coerceAtLeast(1))
         val paceDiff = (evenPace - spent).roundToInt()
@@ -446,13 +355,13 @@ object KharchaStats {
             paceDiff = paceDiff,
             vsLastMonth = prevComparable?.let { it - spent },
             lastMonthName = prevLabel,
-            biggestCategory = biggestCategory,
+            biggestCategory = catBreakdown.biggest,
             dailyTotals = bucketTotals,
-            dailyMax = dailyMax,
-            dailyMaxDay = dailyMaxDay,
-            yAxisMax = yAxisMax,
-            cumulativeSpend = cumulativeSpend,
-            categoryShares = categoryShares,
+            dailyMax = bars.max,
+            dailyMaxDay = bars.maxDay,
+            yAxisMax = bars.yAxisMax,
+            cumulativeSpend = bars.cumulative,
+            categoryShares = catBreakdown.shares,
             paymentSplit = paymentSplit,
             paymentCount = expenses.size,
             topSpends = topSpends,
@@ -527,6 +436,73 @@ object KharchaStats {
                 compareByDescending<BudgetCardStats> { it.isOver }
                     .thenByDescending { it.usedPct }
             )
+    }
+
+    // ---------------------------------------------------------------------------------------------
+    // Small shared helpers. The month, week and year snapshots all need the same chart maths, so it
+    // is written once here instead of being copied into each snapshot function.
+    // ---------------------------------------------------------------------------------------------
+
+    /** Tallest bar, which bucket it is (1-based), a tidy axis ceiling, and the running-total line. */
+    private data class BarStats(
+        val max: Double,
+        val maxDay: Int,
+        val yAxisMax: Double,
+        val cumulative: List<Double>
+    )
+
+    private fun barStats(bucketTotals: List<Double>): BarStats {
+        val max = bucketTotals.maxOrNull() ?: 0.0
+        val maxDay = if (bucketTotals.isNotEmpty()) {
+            bucketTotals.indexOfFirst { it == max }.coerceAtLeast(0) + 1
+        } else {
+            1
+        }
+        var running = 0.0
+        val cumulative = bucketTotals.map { running += it; running }
+        return BarStats(max = max, maxDay = maxDay, yAxisMax = niceRoundUp(max), cumulative = cumulative)
+    }
+
+    /** Spend per category (in chart order, %s summing to 100) plus the single biggest category. */
+    private data class CategoryBreakdown(
+        val shares: List<CategoryShare>,
+        val biggest: KharchaCategory?
+    )
+
+    private fun categoryBreakdown(expenses: List<KharchaTransaction>, spent: Double): CategoryBreakdown {
+        val catSums = KharchaCategory.chartOrder.mapNotNull { cat ->
+            val sum = expenses.filter { it.categoryId == cat.id }.sumOf { it.amount }
+            if (sum > 0.0) cat to sum else null
+        }
+        return CategoryBreakdown(
+            shares = computeBalancedShares(catSums, spent),
+            biggest = catSums.maxByOrNull { it.second }?.first
+        )
+    }
+
+    /** How the spending splits across payment methods, biggest first, %s summing to 100. */
+    private fun paymentSplitFor(expenses: List<KharchaTransaction>, spent: Double): List<PaymentSplitItem> {
+        val paymentRaw = KharchaPaymentMethod.entries.mapNotNull { method ->
+            val list = expenses.filter { it.paymentMethod == method }
+            if (list.isNotEmpty()) Triple(method, list.sumOf { it.amount }, list.size) else null
+        }.sortedByDescending { it.second }
+        val paymentPcts = balancePercentages(paymentRaw.map { it.second }, spent)
+        return paymentRaw.mapIndexed { idx, (method, amount, count) ->
+            PaymentSplitItem(method = method, amount = amount, pct = paymentPcts.getOrElse(idx) { 0 }, count = count)
+        }
+    }
+
+    /** The five transaction titles with the most spent, each with a 0..1 ratio against the top one. */
+    private fun topSpendsFor(expenses: List<KharchaTransaction>): List<TopSpendItem> {
+        val topGroups = expenses
+            .groupBy { it.title.trim().ifBlank { it.category.displayName } }
+            .map { (title, list) -> title to list.sumOf { it.amount } }
+            .sortedByDescending { it.second }
+            .take(5)
+        val maxTop = topGroups.firstOrNull()?.second?.takeIf { it > 0.0 } ?: 1.0
+        return topGroups.map { (title, amt) ->
+            TopSpendItem(title = title, amount = amt, ratio = (amt / maxTop).toFloat().coerceIn(0f, 1f))
+        }
     }
 
     private fun computeBalancedShares(

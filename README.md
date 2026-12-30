@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # RupeeLedger — Android Expense & Income Tracker
 
 A dark-minimalist, offline-first Expense & Income Tracker for Android built with **Kotlin**, **Jetpack Compose**, **Material 3**, **Room**, **Coroutines/Flow**, and **Hilt DI**.
@@ -62,6 +61,3 @@ app/src/main/java/com/rupeeledger/app/
 - `android:allowBackup="false"` and `data_extraction_rules.xml` prevent unencrypted cloud backup of financial records.
 - `SmsBroadcastReceiver` requires `android.permission.BROADCAST_SMS` so only the system telephony service can trigger it.
 - Zero network permissions (`INTERNET` is not requested) — 100% on-device processing.
-=======
-# expences_tracker
->>>>>>> a2a4eba29508e1c9b82804f4a0440719332b80fd
