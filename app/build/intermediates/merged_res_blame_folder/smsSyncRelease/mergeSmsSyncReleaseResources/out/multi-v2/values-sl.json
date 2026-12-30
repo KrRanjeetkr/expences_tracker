@@ -4,58 +4,7 @@
             "outputFile": "com.rupeeledger.app-mergeSmsSyncReleaseResources-72:/values-sl/values-sl.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\66033c367fa6275a0294058b0e765df9\\transformed\\ui-release\\res\\values-sl\\values-sl.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "105,200,281,377,475,560,637,724,816,898,980,1066,1138,1215,1295,1373,1451,1521",
-                        "endColumns": "94,80,95,97,84,76,86,91,81,81,85,71,76,79,77,77,69,120",
-                        "endOffsets": "195,276,372,470,555,632,719,811,893,975,1061,1133,1210,1290,1368,1446,1516,1637"
-                    },
-                    "to": {
-                        "startLines": "36,37,57,59,60,71,72,130,131,132,133,135,136,137,138,140,141,142",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "3568,3663,6075,6262,6360,7734,7811,14211,14303,14385,14467,14637,14709,14786,14866,15045,15123,15193",
-                        "endColumns": "94,80,95,97,84,76,86,91,81,81,85,71,76,79,77,77,69,120",
-                        "endOffsets": "3658,3739,6166,6355,6440,7806,7893,14298,14380,14462,14548,14704,14781,14861,14939,15118,15188,15309"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\b777983bedc6594e1f84976937f58538\\transformed\\foundation-release\\res\\values-sl\\values-sl.xml",
-                    "from": {
-                        "startLines": "2,3",
-                        "startColumns": "4,4",
-                        "startOffsets": "55,145",
-                        "endColumns": "89,90",
-                        "endOffsets": "140,231"
-                    },
-                    "to": {
-                        "startLines": "143,144",
-                        "startColumns": "4,4",
-                        "startOffsets": "15314,15404",
-                        "endColumns": "89,90",
-                        "endOffsets": "15399,15490"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\714c2980c093916ac0a94fe247908734\\transformed\\core-1.15.0\\res\\values-sl\\values-sl.xml",
-                    "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,152,254,352,456,559,661,778",
-                        "endColumns": "96,101,97,103,102,101,116,100",
-                        "endOffsets": "147,249,347,451,554,656,773,874"
-                    },
-                    "to": {
-                        "startLines": "29,30,31,32,33,34,35,139",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "2845,2942,3044,3142,3246,3349,3451,14944",
-                        "endColumns": "96,101,97,103,102,101,116,100",
-                        "endOffsets": "2937,3039,3137,3241,3344,3446,3563,15040"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\996de4c970bab9f73433626a9ee802dd\\transformed\\play-services-base-18.3.0\\res\\values-sl\\values.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\4a7fb26da7d7429155e5c173f6fad2c5\\transformed\\play-services-base-18.3.0\\res\\values-sl\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
@@ -72,24 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\ba770000eef6ff6adf29deef20160e76\\transformed\\play-services-basement-18.3.0\\res\\values-sl\\values.xml",
-                    "from": {
-                        "startLines": "4",
-                        "startColumns": "0",
-                        "startOffsets": "195",
-                        "endColumns": "135",
-                        "endOffsets": "330"
-                    },
-                    "to": {
-                        "startLines": "46",
-                        "startColumns": "4",
-                        "startOffsets": "4746",
-                        "endColumns": "139",
-                        "endOffsets": "4881"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\53d71c7b548a40d8ecbe6cc0b5bb1246\\transformed\\appcompat-1.7.0\\res\\values-sl\\values-sl.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\fdd9a55171e18efcaaac73098651bb4d\\transformed\\appcompat-1.7.0\\res\\values-sl\\values-sl.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -106,7 +38,75 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\6f9257b165cb84ec00a41ff2037eace4\\transformed\\material3-release\\res\\values-sl\\values-sl.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\28b1efc649f0e5f8cf65f871824cc663\\transformed\\ui-release\\res\\values-sl\\values-sl.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "105,200,281,377,475,560,637,724,816,898,980,1066,1138,1215,1295,1373,1451,1521",
+                        "endColumns": "94,80,95,97,84,76,86,91,81,81,85,71,76,79,77,77,69,120",
+                        "endOffsets": "195,276,372,470,555,632,719,811,893,975,1061,1133,1210,1290,1368,1446,1516,1637"
+                    },
+                    "to": {
+                        "startLines": "36,37,57,59,60,71,72,130,131,132,133,135,136,137,138,140,141,142",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "3568,3663,6075,6262,6360,7734,7811,14211,14303,14385,14467,14637,14709,14786,14866,15045,15123,15193",
+                        "endColumns": "94,80,95,97,84,76,86,91,81,81,85,71,76,79,77,77,69,120",
+                        "endOffsets": "3658,3739,6166,6355,6440,7806,7893,14298,14380,14462,14548,14704,14781,14861,14939,15118,15188,15309"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\aeee2e374f1551e3ba293698be1e4fbc\\transformed\\foundation-release\\res\\values-sl\\values-sl.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,145",
+                        "endColumns": "89,90",
+                        "endOffsets": "140,231"
+                    },
+                    "to": {
+                        "startLines": "143,144",
+                        "startColumns": "4,4",
+                        "startOffsets": "15314,15404",
+                        "endColumns": "89,90",
+                        "endOffsets": "15399,15490"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\cb9dbc9f2ba6cdbaf77ef206795db52e\\transformed\\biometric-1.1.0\\res\\values-sl\\values-sl.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,162,253,374,512,642,768,893,1033,1132,1275,1409",
+                        "endColumns": "106,90,120,137,129,125,124,139,98,142,133,132",
+                        "endOffsets": "157,248,369,507,637,763,888,1028,1127,1270,1404,1537"
+                    },
+                    "to": {
+                        "startLines": "56,58,61,62,63,64,65,66,67,68,69,70",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "5968,6171,6445,6566,6704,6834,6960,7085,7225,7324,7467,7601",
+                        "endColumns": "106,90,120,137,129,125,124,139,98,142,133,132",
+                        "endOffsets": "6070,6257,6561,6699,6829,6955,7080,7220,7319,7462,7596,7729"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\f0b9714bd8825ba7289c40b9dea8b8cd\\transformed\\play-services-basement-18.3.0\\res\\values-sl\\values.xml",
+                    "from": {
+                        "startLines": "4",
+                        "startColumns": "0",
+                        "startOffsets": "195",
+                        "endColumns": "135",
+                        "endOffsets": "330"
+                    },
+                    "to": {
+                        "startLines": "46",
+                        "startColumns": "4",
+                        "startOffsets": "4746",
+                        "endColumns": "139",
+                        "endOffsets": "4881"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\bfc6983d4c91d71926045d621c580465\\transformed\\material3-release\\res\\values-sl\\values-sl.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -123,20 +123,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\064850c932fccf514cf3dec79e9d83bc\\transformed\\biometric-1.1.0\\res\\values-sl\\values-sl.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\5d600f46d11bff1741569ae39298cc00\\transformed\\core-1.15.0\\res\\values-sl\\values-sl.xml",
                     "from": {
-                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,162,253,374,512,642,768,893,1033,1132,1275,1409",
-                        "endColumns": "106,90,120,137,129,125,124,139,98,142,133,132",
-                        "endOffsets": "157,248,369,507,637,763,888,1028,1127,1270,1404,1537"
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,152,254,352,456,559,661,778",
+                        "endColumns": "96,101,97,103,102,101,116,100",
+                        "endOffsets": "147,249,347,451,554,656,773,874"
                     },
                     "to": {
-                        "startLines": "56,58,61,62,63,64,65,66,67,68,69,70",
-                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
-                        "startOffsets": "5968,6171,6445,6566,6704,6834,6960,7085,7225,7324,7467,7601",
-                        "endColumns": "106,90,120,137,129,125,124,139,98,142,133,132",
-                        "endOffsets": "6070,6257,6561,6699,6829,6955,7080,7220,7319,7462,7596,7729"
+                        "startLines": "29,30,31,32,33,34,35,139",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "2845,2942,3044,3142,3246,3349,3451,14944",
+                        "endColumns": "96,101,97,103,102,101,116,100",
+                        "endOffsets": "2937,3039,3137,3241,3344,3446,3563,15040"
                     }
                 }
             ]

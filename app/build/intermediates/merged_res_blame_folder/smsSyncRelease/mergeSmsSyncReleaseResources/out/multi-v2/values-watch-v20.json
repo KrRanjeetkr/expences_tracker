@@ -4,7 +4,7 @@
             "outputFile": "com.rupeeledger.app-mergeSmsSyncReleaseResources-72:/values-watch-v20/values-watch-v20.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\462059e8220e4c876adefb88203b35e4\\transformed\\core-splashscreen-1.0.1\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\a9c7982e7367a33bb5ab593d4200660e\\transformed\\core-splashscreen-1.0.1\\res\\values-watch-v20\\values-watch-v20.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -21,7 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\0332b44e60ca6f3fae9cdcdf51ca195b\\transformed\\play-services-auth-21.2.0\\res\\values-watch-v20\\values.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\3de06bcd5f80c84680479f5d5c9fde0c\\transformed\\play-services-auth-21.2.0\\res\\values-watch-v20\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11",
                         "startColumns": "0,0,0,0,0,0,0,0",
@@ -38,7 +38,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\53d71c7b548a40d8ecbe6cc0b5bb1246\\transformed\\appcompat-1.7.0\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "source": "C:\\Users\\User.TTL-LAP-119\\.gradle\\caches\\8.10.2\\transforms\\fdd9a55171e18efcaaac73098651bb4d\\transformed\\appcompat-1.7.0\\res\\values-watch-v20\\values-watch-v20.xml",
                     "from": {
                         "startLines": "2,5,8",
                         "startColumns": "4,4,4",

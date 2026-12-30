@@ -1,6 +1,6 @@
 <lint-module
     format="1"
-    dir="D:\Figma\app"
+    dir="D:\Demo Project\expences_tracker\app"
     name=":app"
     type="APP"
     maven="RupeeLedger:app:unspecified"

@@ -1,4 +1,4 @@
-# The proguard configuration file for the following section is D:\Figma\app\build\intermediates\aapt_proguard_file\smsSyncRelease\processSmsSyncReleaseResources\aapt_rules.txt
+# The proguard configuration file for the following section is D:\Demo Project\expences_tracker\app\build\intermediates\aapt_proguard_file\smsSyncRelease\processSmsSyncReleaseResources\aapt_rules.txt
 -keep class androidx.core.app.CoreComponentFactory { <init>(); }
 -keep class androidx.core.content.FileProvider { <init>(); }
 -keep class androidx.profileinstaller.ProfileInstallReceiver { <init>(); }
@@ -66,8 +66,8 @@
 -keep class androidx.core.widget.NestedScrollView { <init>(android.content.Context, android.util.AttributeSet); }
 
 
-# End of content from D:\Figma\app\build\intermediates\aapt_proguard_file\smsSyncRelease\processSmsSyncReleaseResources\aapt_rules.txt
-# The proguard configuration file for the following section is D:\Figma\app\build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.7.3
+# End of content from D:\Demo Project\expences_tracker\app\build\intermediates\aapt_proguard_file\smsSyncRelease\processSmsSyncReleaseResources\aapt_rules.txt
+# The proguard configuration file for the following section is D:\Demo Project\expences_tracker\app\build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.7.3
 # This is a configuration file for ProGuard.
 # http://proguard.sourceforge.net/index.html#manual/usage.html
 #
@@ -158,8 +158,8 @@
 # These classes are duplicated between android.jar and core-lambda-stubs.jar.
 -dontnote java.lang.invoke.**
 
-# End of content from D:\Figma\app\build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.7.3
-# The proguard configuration file for the following section is D:\Figma\app\proguard-rules.pro
+# End of content from D:\Demo Project\expences_tracker\app\build\intermediates\default_proguard_files\global\proguard-android-optimize.txt-8.7.3
+# The proguard configuration file for the following section is D:\Demo Project\expences_tracker\app\proguard-rules.pro
 # Room
 -keep class * extends androidx.room.RoomDatabase
 -keep @androidx.room.Entity class *
@@ -169,8 +169,8 @@
 -keep class dagger.hilt.** { *; }
 -keep class javax.inject.** { *; }
 
-# End of content from D:\Figma\app\proguard-rules.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\064850c932fccf514cf3dec79e9d83bc\transformed\biometric-1.1.0\proguard.txt
+# End of content from D:\Demo Project\expences_tracker\app\proguard-rules.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\cb9dbc9f2ba6cdbaf77ef206795db52e\transformed\biometric-1.1.0\proguard.txt
 # Copyright (C) 2020 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -219,8 +219,8 @@
     <methods>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\064850c932fccf514cf3dec79e9d83bc\transformed\biometric-1.1.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\53d71c7b548a40d8ecbe6cc0b5bb1246\transformed\appcompat-1.7.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\cb9dbc9f2ba6cdbaf77ef206795db52e\transformed\biometric-1.1.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\fdd9a55171e18efcaaac73098651bb4d\transformed\appcompat-1.7.0\proguard.txt
 # Copyright (C) 2018 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -240,8 +240,8 @@
   <methods>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\53d71c7b548a40d8ecbe6cc0b5bb1246\transformed\appcompat-1.7.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f6b4162acc79caf966992f10bbf53cac\transformed\navigation-common-2.8.5\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\fdd9a55171e18efcaaac73098651bb4d\transformed\appcompat-1.7.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0780428f3ed621ad4c7fc78597580a3f\transformed\navigation-common-2.8.5\proguard.txt
 # Copyright (C) 2019 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -271,8 +271,8 @@
 -keepattributes RuntimeVisibleAnnotations
 -keep,allowobfuscation,allowshrinking class * extends androidx.navigation.Navigator
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f6b4162acc79caf966992f10bbf53cac\transformed\navigation-common-2.8.5\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\80e086a06cd3f25e57d01eca1da9de29\transformed\hilt-android-2.52\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0780428f3ed621ad4c7fc78597580a3f\transformed\navigation-common-2.8.5\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\59ba2683a684781b68846536a2718857\transformed\hilt-android-2.52\proguard.txt
 # Keep for the reflective cast done in EntryPoints.
 # See b/183070411#comment4 for more info.
 -keep,allowobfuscation,allowshrinking @dagger.hilt.EntryPoint class *# Keep for the reflective cast done in EntryPoints.
@@ -281,8 +281,8 @@
 # See b/183070411#comment4 for more info.
 -keep,allowobfuscation,allowshrinking @dagger.hilt.internal.ComponentEntryPoint class *
 -keep,allowobfuscation,allowshrinking @dagger.hilt.internal.GeneratedEntryPoint class *
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\80e086a06cd3f25e57d01eca1da9de29\transformed\hilt-android-2.52\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\ae688b6fad10d34025b563cda9dc9141\transformed\play-services-auth-base-18.0.10\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\59ba2683a684781b68846536a2718857\transformed\hilt-android-2.52\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2eaabacf6f0073d84246aecde7f611d1\transformed\play-services-auth-base-18.0.10\proguard.txt
 # We keep all fields for every generated proto file as the runtime uses
 # reflection over them that ProGuard cannot detect. Without this keep
 # rule, fields may be removed that would cause runtime failures.
@@ -290,14 +290,14 @@
   <fields>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\ae688b6fad10d34025b563cda9dc9141\transformed\play-services-auth-base-18.0.10\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\d10b1625d58b039021ee0843445b77d7\transformed\play-services-fido-20.0.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2eaabacf6f0073d84246aecde7f611d1\transformed\play-services-auth-base-18.0.10\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0b295313758116936c3c48aff9f10b13\transformed\play-services-fido-20.0.1\proguard.txt
 # Methods enable and disable in this class are complained as unresolved
 # references, but they are system APIs and are not used by Fido client apps.
 -dontwarn android.nfc.NfcAdapter
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\d10b1625d58b039021ee0843445b77d7\transformed\play-services-fido-20.0.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\996de4c970bab9f73433626a9ee802dd\transformed\play-services-base-18.3.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0b295313758116936c3c48aff9f10b13\transformed\play-services-fido-20.0.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4a7fb26da7d7429155e5c173f6fad2c5\transformed\play-services-base-18.3.0\proguard.txt
 # b/35135904 Ensure that proguard will not strip the mResultGuardian.
 -keepclassmembers class com.google.android.gms.common.api.internal.BasePendingResult {
   com.google.android.gms.common.api.internal.BasePendingResult$ReleasableResultGuardian mResultGuardian;
@@ -305,14 +305,14 @@
 
 
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\996de4c970bab9f73433626a9ee802dd\transformed\play-services-base-18.3.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\c21f142a8a89cadebeb31c76141f0b9d\transformed\room-runtime-2.6.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4a7fb26da7d7429155e5c173f6fad2c5\transformed\play-services-base-18.3.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\29aea72e1efda17f7bd02e56b15feb7b\transformed\room-runtime-2.6.1\proguard.txt
 -keep class * extends androidx.room.RoomDatabase
 -dontwarn androidx.room.paging.**
 -dontwarn androidx.lifecycle.LiveData
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\c21f142a8a89cadebeb31c76141f0b9d\transformed\room-runtime-2.6.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\185300003ccd7773d52bde64d5d7d36a\transformed\work-runtime-2.10.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\29aea72e1efda17f7bd02e56b15feb7b\transformed\room-runtime-2.6.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\054d184df1be39a2ec0ebfd7569b5eb8\transformed\work-runtime-2.10.0\proguard.txt
 # Keep ListenableWorker / Worker if not removed during shrinking
 -keepnames class * extends androidx.work.ListenableWorker
 # Keep all constructors on ListenableWorker, Worker if class is kept
@@ -329,8 +329,8 @@
 # Keep constructor on InputMerger if class is kept
 -keepclassmembers class * extends androidx.work.InputMerger { void <init>(); }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\185300003ccd7773d52bde64d5d7d36a\transformed\work-runtime-2.10.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4bb90239b228f0da55226174af195eed\transformed\savedstate-1.2.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\054d184df1be39a2ec0ebfd7569b5eb8\transformed\work-runtime-2.10.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f857d15e2b1d0d40dacd6e7761374207\transformed\savedstate-1.2.1\proguard.txt
 # Copyright (C) 2019 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -349,8 +349,8 @@
     <init>();
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4bb90239b228f0da55226174af195eed\transformed\savedstate-1.2.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\da824fa46adef2b2c4be7e7b8228bfdf\transformed\lifecycle-viewmodel-release\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f857d15e2b1d0d40dacd6e7761374207\transformed\savedstate-1.2.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\19c38803c7b13ee65fe77de99a0cd10b\transformed\lifecycle-viewmodel-release\proguard.txt
 -keepclassmembers,allowobfuscation class * extends androidx.lifecycle.ViewModel {
     <init>();
 }
@@ -359,8 +359,8 @@
     <init>(android.app.Application);
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\da824fa46adef2b2c4be7e7b8228bfdf\transformed\lifecycle-viewmodel-release\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\02f9475e5e44711ff054158dc56803af\transformed\lifecycle-runtime-release\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\19c38803c7b13ee65fe77de99a0cd10b\transformed\lifecycle-viewmodel-release\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2c42ec5fc3068b72046f0b34d650661e\transformed\lifecycle-runtime-release\proguard.txt
 -keepattributes AnnotationDefault,
                 RuntimeVisibleAnnotations,
                 RuntimeVisibleParameterAnnotations,
@@ -388,8 +388,8 @@
 # Also this rule prevents registerIn from being inlined.
 -keepclassmembers class androidx.lifecycle.ReportFragment$LifecycleCallbacks { *; }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\02f9475e5e44711ff054158dc56803af\transformed\lifecycle-runtime-release\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\04338eb62a32c8a9f3c9adcb2b379bda\transformed\lifecycle-viewmodel-savedstate-2.8.7\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2c42ec5fc3068b72046f0b34d650661e\transformed\lifecycle-runtime-release\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\9e141a8a2062eacf56613f213fd8d2f5\transformed\lifecycle-viewmodel-savedstate-2.8.7\proguard.txt
 -keepclassmembers,allowobfuscation class * extends androidx.lifecycle.ViewModel {
     <init>(androidx.lifecycle.SavedStateHandle);
 }
@@ -398,12 +398,12 @@
     <init>(android.app.Application,androidx.lifecycle.SavedStateHandle);
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\04338eb62a32c8a9f3c9adcb2b379bda\transformed\lifecycle-viewmodel-savedstate-2.8.7\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4e5b387c362cf436dc383c900dd4bf3e\transformed\lifecycle-process-2.8.7\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\9e141a8a2062eacf56613f213fd8d2f5\transformed\lifecycle-viewmodel-savedstate-2.8.7\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2c79c17265d8c00b16efe73ae202c263\transformed\lifecycle-process-2.8.7\proguard.txt
 # this rule is need to work properly when app is compiled with api 28, see b/142778206
 -keepclassmembers class * extends androidx.lifecycle.EmptyActivityLifecycleCallbacks { *; }
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\4e5b387c362cf436dc383c900dd4bf3e\transformed\lifecycle-process-2.8.7\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\abfeeb5d5db618a60d579eb00d819d7f\transformed\lifecycle-runtime-compose-release\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\2c79c17265d8c00b16efe73ae202c263\transformed\lifecycle-process-2.8.7\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\30a4984c38db6fcd8522fa165b96e0ac\transformed\lifecycle-runtime-compose-release\proguard.txt
 # Workaround for https://issuetracker.google.com/issues/346808608
 #
 # `androidx.lifecycle.compose.LocalLifecycleOwner` will reflectively lookup for
@@ -423,8 +423,8 @@
     public static *** getLocalLifecycleOwner();
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\abfeeb5d5db618a60d579eb00d819d7f\transformed\lifecycle-runtime-compose-release\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\135fb1e4a8151a31f0a412776ed2680b\transformed\runtime-release\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\30a4984c38db6fcd8522fa165b96e0ac\transformed\lifecycle-runtime-compose-release\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\cfe61e759285c7350d8d2f09ca0c885d\transformed\runtime-release\proguard.txt
 -assumenosideeffects public class androidx.compose.runtime.ComposerKt {
     void sourceInformation(androidx.compose.runtime.Composer,java.lang.String);
     void sourceInformationMarkerStart(androidx.compose.runtime.Composer,int,java.lang.String);
@@ -440,8 +440,8 @@
 -assumenosideeffects public class androidx.compose.runtime.ComposerImpl {
     void <clinit>();
 }
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\135fb1e4a8151a31f0a412776ed2680b\transformed\runtime-release\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\91387e506b2777778513b382a2a6aa3f\transformed\rules\lib\META-INF\com.android.tools\r8-from-1.6.0\coroutines.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\cfe61e759285c7350d8d2f09ca0c885d\transformed\runtime-release\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1687f8a85b4100b21f3abbb28fafcb56\transformed\rules\lib\META-INF\com.android.tools\r8-from-1.6.0\coroutines.pro
 # Allow R8 to optimize away the FastServiceLoader.
 # Together with ServiceLoader optimization in R8
 # this results in direct instantiation when loading Dispatchers.Main
@@ -465,14 +465,14 @@
     boolean getRECOVER_STACK_TRACES() return false;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\91387e506b2777778513b382a2a6aa3f\transformed\rules\lib\META-INF\com.android.tools\r8-from-1.6.0\coroutines.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\5f985e0d2c575c3f0e228738f8a3753c\transformed\rules\lib\META-INF\proguard\androidx.datastore_datastore-preferences-core.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1687f8a85b4100b21f3abbb28fafcb56\transformed\rules\lib\META-INF\com.android.tools\r8-from-1.6.0\coroutines.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\91d69e93c788a9d9b725288c921309d7\transformed\rules\lib\META-INF\proguard\androidx.datastore_datastore-preferences-core.pro
 -keepclassmembers class * extends androidx.datastore.preferences.protobuf.GeneratedMessageLite {
     <fields>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\5f985e0d2c575c3f0e228738f8a3753c\transformed\rules\lib\META-INF\proguard\androidx.datastore_datastore-preferences-core.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\906603c0b10c4917c72fbcb804862792\transformed\rules\lib\META-INF\com.android.tools\r8\coroutines.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\91d69e93c788a9d9b725288c921309d7\transformed\rules\lib\META-INF\proguard\androidx.datastore_datastore-preferences-core.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\edb882d7ef7f0cdd5db139a0bcba6e7f\transformed\rules\lib\META-INF\com.android.tools\r8\coroutines.pro
 # When editing this file, update the following files as well:
 # - META-INF/proguard/coroutines.pro
 # - META-INF/com.android.tools/proguard/coroutines.pro
@@ -500,12 +500,12 @@
 
 # An annotation used for build tooling, won't be directly accessed.
 -dontwarn org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\906603c0b10c4917c72fbcb804862792\transformed\rules\lib\META-INF\com.android.tools\r8\coroutines.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\3002e86e1bd6b257acb6b7867f3f225b\transformed\play-services-tasks-18.1.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\edb882d7ef7f0cdd5db139a0bcba6e7f\transformed\rules\lib\META-INF\com.android.tools\r8\coroutines.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\47ba81b6d7c376c91e93b25c7cbf150d\transformed\play-services-tasks-18.1.0\proguard.txt
 
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\3002e86e1bd6b257acb6b7867f3f225b\transformed\play-services-tasks-18.1.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\ba770000eef6ff6adf29deef20160e76\transformed\play-services-basement-18.3.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\47ba81b6d7c376c91e93b25c7cbf150d\transformed\play-services-tasks-18.1.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f0b9714bd8825ba7289c40b9dea8b8cd\transformed\play-services-basement-18.3.0\proguard.txt
 # Needed when building against pre-Marshmallow SDK.
 -dontwarn android.security.NetworkSecurityPolicy
 
@@ -583,8 +583,8 @@
 
 
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\ba770000eef6ff6adf29deef20160e76\transformed\play-services-basement-18.3.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\3009794b7ba6f72a8622800c2e9d552e\transformed\fragment-1.5.7\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f0b9714bd8825ba7289c40b9dea8b8cd\transformed\play-services-basement-18.3.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\85773cdd94aab677957f5292ad8ebbdf\transformed\fragment-1.5.7\proguard.txt
 # Copyright (C) 2020 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -605,8 +605,8 @@
     public <init>();
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\3009794b7ba6f72a8622800c2e9d552e\transformed\fragment-1.5.7\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\66033c367fa6275a0294058b0e765df9\transformed\ui-release\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\85773cdd94aab677957f5292ad8ebbdf\transformed\fragment-1.5.7\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\28b1efc649f0e5f8cf65f871824cc663\transformed\ui-release\proguard.txt
 # Copyright (C) 2020 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -641,8 +641,8 @@
 # reflection to determine the class type. See b/265188224 for more context.
 -keep,allowshrinking class * extends androidx.compose.ui.node.ModifierNodeElement
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\66033c367fa6275a0294058b0e765df9\transformed\ui-release\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0e4750ef115c58496b3ad4d9efb84bca\transformed\vectordrawable-animated-1.1.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\28b1efc649f0e5f8cf65f871824cc663\transformed\ui-release\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\67fd965de98dcb3551167c35baf51832\transformed\vectordrawable-animated-1.1.0\proguard.txt
 # Copyright (C) 2016 The Android Open Source Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
@@ -663,14 +663,14 @@
    *** get*();
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\0e4750ef115c58496b3ad4d9efb84bca\transformed\vectordrawable-animated-1.1.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\80e5014346f1d503285c050ecd1d3781\transformed\graphics-path-1.0.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\67fd965de98dcb3551167c35baf51832\transformed\vectordrawable-animated-1.1.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\56a3c0e688f8ff17d3e7ada2ae61089b\transformed\graphics-path-1.0.1\proguard.txt
 -keepclasseswithmembers class androidx.graphics.path.** {
     native <methods>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\80e5014346f1d503285c050ecd1d3781\transformed\graphics-path-1.0.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\714c2980c093916ac0a94fe247908734\transformed\core-1.15.0\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\56a3c0e688f8ff17d3e7ada2ae61089b\transformed\graphics-path-1.0.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\5d600f46d11bff1741569ae39298cc00\transformed\core-1.15.0\proguard.txt
 # Never inline methods, but allow shrinking and obfuscation.
 -keepclassmembernames,allowobfuscation,allowshrinking class androidx.core.view.ViewCompat$Api* {
   <methods>;
@@ -688,8 +688,8 @@
   <methods>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\714c2980c093916ac0a94fe247908734\transformed\core-1.15.0\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\900ef11d449e310ca84dac241ba99f59\transformed\startup-runtime-1.1.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\5d600f46d11bff1741569ae39298cc00\transformed\core-1.15.0\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\eaf92982333c4fdcb3ab76ad8ef90f90\transformed\startup-runtime-1.1.1\proguard.txt
 # It's important that we preserve initializer names, given they are used in the AndroidManifest.xml.
 -keepnames class * extends androidx.startup.Initializer
 
@@ -703,15 +703,15 @@
 
 -assumenosideeffects class androidx.startup.StartupLogger { public static <methods>; }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\900ef11d449e310ca84dac241ba99f59\transformed\startup-runtime-1.1.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\6257e052fcb89d629766ce236ca3d85d\transformed\versionedparcelable-1.1.1\proguard.txt
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\eaf92982333c4fdcb3ab76ad8ef90f90\transformed\startup-runtime-1.1.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\da1625e2e34c5db5815d282249787dcf\transformed\versionedparcelable-1.1.1\proguard.txt
 -keep class * implements androidx.versionedparcelable.VersionedParcelable
 -keep public class android.support.**Parcelizer { *; }
 -keep public class androidx.**Parcelizer { *; }
 -keep public class androidx.versionedparcelable.ParcelImpl
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\6257e052fcb89d629766ce236ca3d85d\transformed\versionedparcelable-1.1.1\proguard.txt
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\04370564dfdf4af22487bba386a4ec3d\transformed\rules\lib\META-INF\proguard\androidx-annotations.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\da1625e2e34c5db5815d282249787dcf\transformed\versionedparcelable-1.1.1\proguard.txt
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\38662b81785823bfbbe4e4ac72fee7d5\transformed\rules\lib\META-INF\proguard\androidx-annotations.pro
 -keep,allowobfuscation @interface androidx.annotation.Keep
 -keep @androidx.annotation.Keep class * {*;}
 
@@ -731,8 +731,8 @@
   @androidx.annotation.DoNotInline <methods>;
 }
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\04370564dfdf4af22487bba386a4ec3d\transformed\rules\lib\META-INF\proguard\androidx-annotations.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1684fd0532736c14ee682a7bd4c7ebbb\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-common.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\38662b81785823bfbbe4e4ac72fee7d5\transformed\rules\lib\META-INF\proguard\androidx-annotations.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\e7efb01d69bbdea855e44596e7291bfa\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-common.pro
 # Keep `Companion` object fields of serializable classes.
 # This avoids serializer lookup through `getDeclaredClasses` as done for named companion objects.
 -if @kotlinx.serialization.Serializable class **
@@ -769,8 +769,8 @@
 # However, since in this case they will not be used, we can disable these warnings
 -dontwarn kotlinx.serialization.internal.ClassValueReferences
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1684fd0532736c14ee682a7bd4c7ebbb\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-common.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1684fd0532736c14ee682a7bd4c7ebbb\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-r8.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\e7efb01d69bbdea855e44596e7291bfa\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-common.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\e7efb01d69bbdea855e44596e7291bfa\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-r8.pro
 # Rule to save runtime annotations on serializable class.
 # If the R8 full mode is used, annotations are removed from classes-files.
 #
@@ -784,20 +784,20 @@
  -if @kotlinx.serialization.Serializable class **
  -keep, allowshrinking, allowoptimization, allowobfuscation, allowaccessmodification class <1>
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\1684fd0532736c14ee682a7bd4c7ebbb\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-r8.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f4c63992a77d79c2d0e23f5e005480ff\transformed\rules\lib\META-INF\proguard\okio.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\e7efb01d69bbdea855e44596e7291bfa\transformed\rules\lib\META-INF\com.android.tools\r8\kotlinx-serialization-r8.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\272f230ba500f4b2ad4bbb4ce026b735\transformed\rules\lib\META-INF\proguard\okio.pro
 # Animal Sniffer compileOnly dependency to ensure APIs are compatible with older versions of Java.
 -dontwarn org.codehaus.mojo.animal_sniffer.*
 
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\f4c63992a77d79c2d0e23f5e005480ff\transformed\rules\lib\META-INF\proguard\okio.pro
-# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\deabcf37b131da320888339700c60e06\transformed\rules\lib\META-INF\com.android.tools\r8\r8.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\272f230ba500f4b2ad4bbb4ce026b735\transformed\rules\lib\META-INF\proguard\okio.pro
+# The proguard configuration file for the following section is C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\9fd29fc6eab110c2db513200df77dc6f\transformed\rules\lib\META-INF\com.android.tools\r8\r8.pro
 -identifiernamestring @dagger.internal.IdentifierNameString class ** {
     static java.lang.String *;
 }
 -keepclassmembers,includedescriptorclasses,allowobfuscation,allowshrinking class * {
    @dagger.internal.KeepFieldType <fields>;
 }
-# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\deabcf37b131da320888339700c60e06\transformed\rules\lib\META-INF\com.android.tools\r8\r8.pro
+# End of content from C:\Users\User.TTL-LAP-119\.gradle\caches\8.10.2\transforms\9fd29fc6eab110c2db513200df77dc6f\transformed\rules\lib\META-INF\com.android.tools\r8\r8.pro
 # The proguard configuration file for the following section is <unknown>
 
 # End of content from <unknown>
