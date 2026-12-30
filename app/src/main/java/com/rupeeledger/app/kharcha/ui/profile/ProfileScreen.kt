@@ -466,7 +466,9 @@ fun ProfileScreen(
         state.transactions.minOfOrNull { it.timestampMillis }
             ?.let { YearMonth.from(KharchaFormatters.toLocalDate(it, state.zoneId)) }
     }
-    val budgetFraction = if (settings.monthlyBudget > 0) (spentThisMonth / settings.monthlyBudget).toFloat() else 0f
+    // Spending limit is income-based now: this month's income × spend-alert percent (see home card).
+    val spendLimit = state.homeSnapshot.budget
+    val budgetFraction = if (spendLimit > 0) (spentThisMonth / spendLimit).toFloat() else 0f
 
     LazyColumn(
         modifier = Modifier
@@ -538,22 +540,28 @@ fun ProfileScreen(
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .clickable { showEditBudget = true }
+                        .clickable { showSpendPercentPicker = true }
                         .padding(horizontal = 16.dp, vertical = 14.dp)
                 ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         RowIcon(Icons.Rounded.TrackChanges)
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                "Spending limit",
+                                fontSize = 15.sp,
+                                color = KharchaColors.Ink
+                            )
+                            Text(
+                                "${settings.spendAlertPercent}% of this month's income",
+                                fontSize = 12.sp,
+                                color = KharchaColors.TextMuted
+                            )
+                        }
                         Text(
-                            "Monthly budget",
-                            fontSize = 15.sp,
-                            color = KharchaColors.Ink,
-                            modifier = Modifier.weight(1f)
-                        )
-                        Text(
-                            KharchaFormatters.formatINR(settings.monthlyBudget),
+                            if (spendLimit > 0) KharchaFormatters.formatINR(spendLimit) else "Add income",
                             fontSize = 15.sp,
                             fontWeight = FontWeight.SemiBold,
-                            color = KharchaColors.Ink
+                            color = if (spendLimit > 0) KharchaColors.Ink else KharchaColors.TextMuted
                         )
                     }
                     Spacer(Modifier.height(10.dp))

@@ -89,6 +89,26 @@ data class MonthStatsSnapshot(
  */
 object KharchaStats {
 
+    /**
+     * The month's spending target = that month's income (SMS credits + manual) × [spendPercent]%.
+     * No income recorded yet → 0.0 (there is no fixed default budget; the home card then prompts
+     * the user to add income instead of showing a made-up limit).
+     */
+    fun incomeBasedBudget(
+        allTransactions: List<KharchaTransaction>,
+        month: YearMonth,
+        spendPercent: Int,
+        zoneId: ZoneId = ZoneId.of("Asia/Kolkata")
+    ): Double {
+        val income = allTransactions
+            .filter {
+                it.type == TxType.INCOME &&
+                    YearMonth.from(KharchaFormatters.toLocalDate(it.timestampMillis, zoneId)) == month
+            }
+            .sumOf { it.amount }
+        return income * spendPercent / 100.0
+    }
+
     fun computeMonthSnapshot(
         allTransactions: List<KharchaTransaction>,
         monthHistory: List<MonthSummary>,

@@ -60,7 +60,7 @@ data class KharchaAppState(
     val monthHistory: List<MonthSummary> = emptyList(),
     val recurring: List<RecurringItem> = emptyList(),
     val homeSnapshot: MonthStatsSnapshot = KharchaStats.computeMonthSnapshot(
-        emptyList(), emptyList(), YearMonth.of(2026, 12), LocalDate.of(2026, 12, 22), 60_000.0
+        emptyList(), emptyList(), YearMonth.of(2026, 12), LocalDate.of(2026, 12, 22), 0.0
     ),
     val statsSnapshot: MonthStatsSnapshot = homeSnapshot,
     val budgetCards: List<BudgetCardStats> = emptyList()
@@ -311,12 +311,16 @@ class KharchaMainViewModel @Inject constructor(
     ) { (tx, budgets, history), (recurring, settings, ready), selectedMonth, period, syncing ->
         val today = clock.today()
         val currentMonth = clock.currentMonth()
+        // Budget is no longer a fixed number: it is this month's income × the user's spend-alert
+        // percent (default 70%, changeable in Profile). No income yet → 0, and the card prompts for it.
+        val homeBudget = KharchaStats.incomeBasedBudget(tx, currentMonth, settings.spendAlertPercent, clock.zoneId)
+        val statsBudget = KharchaStats.incomeBasedBudget(tx, selectedMonth, settings.spendAlertPercent, clock.zoneId)
         val homeSnap = KharchaStats.computeMonthSnapshot(
             allTransactions = tx,
             monthHistory = history,
             month = currentMonth,
             today = today,
-            monthlyBudget = settings.monthlyBudget,
+            monthlyBudget = homeBudget,
             zoneId = clock.zoneId
         )
         val statsSnap = KharchaStats.computeStatsSnapshot(
@@ -325,7 +329,7 @@ class KharchaMainViewModel @Inject constructor(
             monthHistory = history,
             month = selectedMonth,
             today = today,
-            monthlyBudget = settings.monthlyBudget,
+            monthlyBudget = statsBudget,
             zoneId = clock.zoneId
         )
         val budgetCards = KharchaStats.computeBudgetCards(

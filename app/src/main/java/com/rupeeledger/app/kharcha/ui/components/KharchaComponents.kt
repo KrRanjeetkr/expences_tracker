@@ -178,13 +178,25 @@ fun KharchaTransactionRow(
             }
         }
         Spacer(Modifier.width(10.dp))
-        Text(
-            text = KharchaFormatters.formatSigned(transaction.amount, transaction.type),
-            fontFamily = DisplayFont,
-            fontSize = 15.sp,
-            fontWeight = FontWeight.SemiBold,
-            color = if (isIncome) KharchaColors.Income else KharchaColors.Ink
-        )
+        // Credit (income) shows green, debit (expense) shows red, each next to the
+        // payment-source logo (bank for UPI/net banking, card for credit/debit card, etc.).
+        val amountColor = if (isIncome) KharchaColors.Income else KharchaColors.Expense
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                imageVector = transaction.paymentMethod.icon,
+                contentDescription = transaction.paymentMethod.label,
+                tint = amountColor,
+                modifier = Modifier.size(16.dp)
+            )
+            Spacer(Modifier.width(6.dp))
+            Text(
+                text = KharchaFormatters.formatSigned(transaction.amount, transaction.type),
+                fontFamily = DisplayFont,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = amountColor
+            )
+        }
     }
 }
 
