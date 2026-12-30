@@ -1,2 +1,2 @@
 #- File Locator -
-listingFile=../../../apk/smsSync/release/output-metadata.json
+listingFile=../../../../../smsSync/release/output-metadata.json
