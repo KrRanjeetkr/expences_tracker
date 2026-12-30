@@ -13685,7 +13685,6 @@ androidx.compose.material.icons.rounded.AccessibilityKt
 androidx.compose.material.icons.rounded.AccessibilityNewKt
 androidx.compose.material.icons.rounded.AccessibleForwardKt
 androidx.compose.material.icons.rounded.AccessibleKt
-androidx.compose.material.icons.rounded.AccountBalanceKt
 androidx.compose.material.icons.rounded.AccountBoxKt
 androidx.compose.material.icons.rounded.AccountTreeKt
 androidx.compose.material.icons.rounded.AdUnitsKt
@@ -14071,7 +14070,6 @@ androidx.compose.material.icons.rounded.CottageKt
 androidx.compose.material.icons.rounded.CountertopsKt
 androidx.compose.material.icons.rounded.CreateKt
 androidx.compose.material.icons.rounded.CreateNewFolderKt
-androidx.compose.material.icons.rounded.CreditCardKt
 androidx.compose.material.icons.rounded.CreditCardOffKt
 androidx.compose.material.icons.rounded.CreditScoreKt
 androidx.compose.material.icons.rounded.CribKt
@@ -14945,7 +14943,6 @@ androidx.compose.material.icons.rounded.PauseCircleOutlineKt
 androidx.compose.material.icons.rounded.PauseKt
 androidx.compose.material.icons.rounded.PausePresentationKt
 androidx.compose.material.icons.rounded.PaymentKt
-androidx.compose.material.icons.rounded.PaymentsKt
 androidx.compose.material.icons.rounded.PedalBikeKt
 androidx.compose.material.icons.rounded.PendingActionsKt
 androidx.compose.material.icons.rounded.PendingKt
@@ -40837,9 +40834,22 @@ com.rupeeledger.app.kharcha.data.KharchaRepository:
     public final java.lang.Object syncSmsInbox(kotlin.coroutines.Continuation)
     public final java.lang.Object syncSmsInboxDetailed(kotlin.coroutines.Continuation)
 com.rupeeledger.app.kharcha.data.KharchaRepository_Factory
+com.rupeeledger.app.kharcha.data.KharchaStats$BarStats:
+    public final double component1()
+    public final int component2()
+    public final double component3()
+    public final java.util.List component4()
+    public final com.rupeeledger.app.kharcha.data.KharchaStats$BarStats copy(double,int,double,java.util.List)
+    public static synthetic com.rupeeledger.app.kharcha.data.KharchaStats$BarStats copy$default(com.rupeeledger.app.kharcha.data.KharchaStats$BarStats,double,int,double,java.util.List,int,java.lang.Object)
+com.rupeeledger.app.kharcha.data.KharchaStats$CategoryBreakdown:
+    public final java.util.List component1()
+    public final com.rupeeledger.app.kharcha.model.KharchaCategory component2()
+    public final com.rupeeledger.app.kharcha.data.KharchaStats$CategoryBreakdown copy(java.util.List,com.rupeeledger.app.kharcha.model.KharchaCategory)
+    public static synthetic com.rupeeledger.app.kharcha.data.KharchaStats$CategoryBreakdown copy$default(com.rupeeledger.app.kharcha.data.KharchaStats$CategoryBreakdown,java.util.List,com.rupeeledger.app.kharcha.model.KharchaCategory,int,java.lang.Object)
 com.rupeeledger.app.kharcha.data.KharchaStats:
     public static synthetic java.util.List computeBudgetCards$default(com.rupeeledger.app.kharcha.data.KharchaStats,java.util.List,java.util.List,java.time.YearMonth,java.time.ZoneId,int,java.lang.Object)
     public static synthetic com.rupeeledger.app.kharcha.data.MonthStatsSnapshot computeStatsSnapshot$default(com.rupeeledger.app.kharcha.data.KharchaStats,com.rupeeledger.app.kharcha.model.StatsPeriod,java.util.List,java.util.List,java.time.YearMonth,java.time.LocalDate,double,java.time.ZoneId,int,java.lang.Object)
+    public static synthetic double incomeBasedBudget$default(com.rupeeledger.app.kharcha.data.KharchaStats,java.util.List,java.time.YearMonth,int,java.time.ZoneId,int,java.lang.Object)
 com.rupeeledger.app.kharcha.data.KharchaTxDao:
     public abstract java.lang.Object update(com.rupeeledger.app.kharcha.data.KharchaTxEntity,kotlin.coroutines.Continuation)
 com.rupeeledger.app.kharcha.data.KharchaTxDao_Impl$update$2
@@ -56636,6 +56646,8 @@ androidx.compose.material.icons.filled.DateRangeKt:
     static void <clinit>()
 androidx.compose.material.icons.filled.EditKt:
     static void <clinit>()
+androidx.compose.material.icons.rounded.AccountBalanceKt:
+    static void <clinit>()
 androidx.compose.material.icons.rounded.AccountBalanceWalletKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.AccountCircleKt:
@@ -56670,6 +56682,8 @@ androidx.compose.material.icons.rounded.CloudOffKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.ConfirmationNumberKt:
     static void <clinit>()
+androidx.compose.material.icons.rounded.CreditCardKt:
+    static void <clinit>()
 androidx.compose.material.icons.rounded.DateRangeKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.DeleteOutlineKt:
@@ -56699,6 +56713,8 @@ androidx.compose.material.icons.rounded.LanguageKt:
 androidx.compose.material.icons.rounded.NotificationsActiveKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.NotificationsNoneKt:
+    static void <clinit>()
+androidx.compose.material.icons.rounded.PaymentsKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.PercentKt:
     static void <clinit>()
@@ -72639,14 +72655,23 @@ com.rupeeledger.app.kharcha.data.KharchaRepository:
     public static com.rupeeledger.app.kharcha.data.KharchaTxEntity toKharchaEntity()
     public static java.lang.Object todaySummary()
     public static java.lang.Object weekSummary()
+com.rupeeledger.app.kharcha.data.KharchaStats$BarStats:
+    public static java.util.List getCumulative()
+    public static double getMax()
+    public static int getMaxDay()
+    public static double getYAxisMax()
+com.rupeeledger.app.kharcha.data.KharchaStats$CategoryBreakdown:
+    public static com.rupeeledger.app.kharcha.model.KharchaCategory getBiggest()
+    public static java.util.List getShares()
 com.rupeeledger.app.kharcha.data.KharchaStats$WhenMappings
 com.rupeeledger.app.kharcha.data.KharchaStats:
     public static final int $stable
-    public static final com.rupeeledger.app.kharcha.data.KharchaStats INSTANCE
+    public static java.util.List computeBalancedShares()
     public static java.util.List computeBudgetCards()
     public static com.rupeeledger.app.kharcha.data.MonthStatsSnapshot computeStatsSnapshot()
     public static com.rupeeledger.app.kharcha.data.MonthStatsSnapshot computeWeekSnapshot()
     public static com.rupeeledger.app.kharcha.data.MonthStatsSnapshot computeYearSnapshot()
+    public static double niceRoundUp()
 com.rupeeledger.app.kharcha.data.KharchaTxDao:
     public abstract java.lang.Object clearAll(kotlin.coroutines.jvm.internal.SuspendLambda)
     public abstract java.lang.Object deleteById()
@@ -72716,7 +72741,6 @@ com.rupeeledger.app.kharcha.data.MonthStatsSnapshot:
     public static com.rupeeledger.app.kharcha.data.MonthStatsSnapshot copy()
     public static com.rupeeledger.app.kharcha.model.KharchaCategory getBiggestCategory()
     public static java.util.List getBucketLabels()
-    public static double getBudget()
     public static int getBudgetUsedPct()
     public static java.util.List getCategoryShares()
     public static java.util.List getCumulativeSpend()
@@ -72857,8 +72881,9 @@ com.rupeeledger.app.kharcha.model.KharchaCategory:
 com.rupeeledger.app.kharcha.model.KharchaPaymentMethod$Companion:
     public static com.rupeeledger.app.kharcha.model.KharchaPaymentMethod fromId()
 com.rupeeledger.app.kharcha.model.KharchaPaymentMethod:
-    public synthetic void <init>(java.lang.String,int,java.lang.String,java.lang.String,long)
+    public synthetic void <init>(java.lang.String,int,java.lang.String,java.lang.String,long,androidx.compose.ui.graphics.vector.ImageVector)
     public static long getChartColor-0d7_KjU()
+    public static androidx.compose.ui.graphics.vector.ImageVector getIcon()
     public static java.lang.String getId()
     public static java.lang.String getLabel()
     public static java.lang.String getShortLabel()
@@ -72872,7 +72897,6 @@ com.rupeeledger.app.kharcha.model.KharchaSettings:
     public static boolean getHasOnboarded()
     public static boolean getHasUnreadNotification()
     public static long getLastBackupAt()
-    public final double getMonthlyBudget()
     public static boolean getMonthlySummary()
     public static java.lang.String getReminderTime()
     public static boolean getSkippedSignIn()
@@ -73026,7 +73050,6 @@ com.rupeeledger.app.kharcha.ui.KharchaAppState:
     public static java.util.List getBudgetCards()
     public static java.util.List getBudgets()
     public final java.time.YearMonth getCurrentMonth()
-    public static com.rupeeledger.app.kharcha.data.MonthStatsSnapshot getHomeSnapshot()
     public static java.util.List getRecurring()
     public static java.time.YearMonth getSelectedMonth()
     public static com.rupeeledger.app.kharcha.model.StatsPeriod getSelectedPeriod()
@@ -73461,7 +73484,7 @@ com.rupeeledger.app.kharcha.ui.components.KharchaComponentsKt$KharchaEmptyState$
 com.rupeeledger.app.kharcha.ui.components.KharchaComponentsKt$KharchaPrimaryButton$1:
     public final void invoke$50()
 com.rupeeledger.app.kharcha.ui.components.KharchaComponentsKt:
-    public static final long KharchaToggle$lambda$16(androidx.compose.runtime.State)
+    public static final long KharchaToggle$lambda$17(androidx.compose.runtime.State)
 com.rupeeledger.app.kharcha.ui.components.SmsDisclosureDialogKt$SmsDisclosureDialog$1:
     public final void invoke$2()
 com.rupeeledger.app.kharcha.ui.components.SmsDisclosureDialogKt$SmsDisclosureDialog$2:
@@ -73719,12 +73742,11 @@ com.rupeeledger.app.kharcha.ui.profile.ProfileScreenKt:
     public static final kotlin.Unit ProfileScreen$lambda$11$lambda$10()
     public static final kotlin.Unit ProfileScreen$lambda$13$lambda$12()
     public static final void ProfileScreen$lambda$16(androidx.compose.runtime.MutableState,boolean)
-    public static final void ProfileScreen$lambda$19(androidx.compose.runtime.MutableState,boolean)
+    public static final void ProfileScreen$lambda$19(androidx.compose.runtime.MutableState)
     public static final void ProfileScreen$lambda$22(androidx.compose.runtime.MutableState,boolean)
     public static final void ProfileScreen$lambda$25(androidx.compose.runtime.MutableState,boolean)
     public static final void ProfileScreen$lambda$28(androidx.compose.runtime.MutableState,boolean)
     public static final kotlin.Unit ProfileScreen$lambda$3$lambda$2()
-    public static final void ProfileScreen$lambda$31(androidx.compose.runtime.MutableState,boolean)
     public static final void ProfileScreen$lambda$34(androidx.compose.runtime.MutableState,boolean)
     public static final kotlin.Unit ProfileScreen$lambda$5$lambda$4()
     public static final java.lang.String ProfileScreen$lambda$63(androidx.compose.runtime.MutableState)
@@ -73884,6 +73906,7 @@ com.rupeeledger.app.ui.theme.KharchaColors:
     public static long getDivider-0d7_KjU()
     public static long getEcgBg-0d7_KjU()
     public static long getEcgGrid-0d7_KjU()
+    public static long getExpense-0d7_KjU()
     public static long getExpenseLine-0d7_KjU()
     public static long getFoodChart-0d7_KjU()
     public static long getFoodTint-0d7_KjU()

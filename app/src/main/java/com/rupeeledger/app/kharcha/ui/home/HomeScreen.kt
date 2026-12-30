@@ -255,7 +255,7 @@ fun HomeScreen(
                                 .padding(horizontal = 10.dp, vertical = 5.dp)
                         ) {
                             Text(
-                                text = "${snap.budgetUsedPct}% of budget",
+                                text = if (snap.budget > 0.0) "${snap.budgetUsedPct}% of budget" else "No income yet",
                                 fontSize = 11.sp,
                                 fontWeight = FontWeight.SemiBold,
                                 color = pillFg
@@ -277,12 +277,14 @@ fun HomeScreen(
                             letterSpacing = (-0.8).sp,
                             color = Color.White
                         )
-                        Text(
-                            text = "/ ${KharchaFormatters.formatINR(snap.budget)}",
-                            fontSize = 16.sp,
-                            color = KharchaColors.OnDarkMuted,
-                            modifier = Modifier.padding(bottom = 7.dp)
-                        )
+                        if (snap.budget > 0.0) {
+                            Text(
+                                text = "/ ${KharchaFormatters.formatINR(snap.budget)}",
+                                fontSize = 16.sp,
+                                color = KharchaColors.OnDarkMuted,
+                                modifier = Modifier.padding(bottom = 7.dp)
+                            )
+                        }
                     }
 
                     Spacer(Modifier.height(16.dp))
@@ -301,14 +303,18 @@ fun HomeScreen(
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Text(
-                            text = if (isOver) {
-                                "${KharchaFormatters.formatINR(abs(snap.left))} over"
-                            } else {
-                                "${KharchaFormatters.formatINR(snap.left)} left"
+                            text = when {
+                                snap.budget <= 0.0 -> "Add income to set a limit"
+                                isOver -> "${KharchaFormatters.formatINR(abs(snap.left))} over"
+                                else -> "${KharchaFormatters.formatINR(snap.left)} left"
                             },
                             fontSize = 14.sp,
                             fontWeight = FontWeight.SemiBold,
-                            color = if (isOver) KharchaColors.DangerBorder else Color.White
+                            color = when {
+                                snap.budget <= 0.0 -> KharchaColors.OnDarkMuted
+                                isOver -> KharchaColors.DangerBorder
+                                else -> Color.White
+                            }
                         )
                         Text(
                             text = "${snap.daysLeft} days to go",

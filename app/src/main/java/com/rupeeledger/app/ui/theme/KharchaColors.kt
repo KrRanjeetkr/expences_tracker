@@ -34,6 +34,8 @@ object KharchaColors {
     val Info = Color(0xFF0284C7)
     val Link = Color(0xFF1D4ED8)
     val Income = Color(0xFF15803D)
+    // Debit/expense amounts: a clear red to mirror the green Income used for credits.
+    val Expense = Color(0xFFDC2626)
     val IncomeSoft = Color(0xFFDCFCE7)
     val IncomeOnPill = Color(0xFF14532D)
     val DangerBar = Color(0xFFDC2626)

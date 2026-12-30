@@ -2,6 +2,7 @@ package com.rupeeledger.app.kharcha.model
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AccountBalance
+import androidx.compose.material.icons.rounded.AccountBalanceWallet
 import androidx.compose.material.icons.rounded.ConfirmationNumber
 import androidx.compose.material.icons.rounded.CreditCard
 import androidx.compose.material.icons.rounded.DirectionsBus
@@ -31,15 +32,17 @@ enum class KharchaPaymentMethod(
     val id: String,
     val label: String,
     val chartColor: Color,
+    /** Source logo shown next to the amount: bank for UPI/net banking, card for cards, etc. */
+    val icon: ImageVector,
     /** Fits a small chip where five methods share one row. */
     val shortLabel: String = label
 ) {
-    UPI("upi", "UPI", KharchaColors.PayUpi),
-    CREDIT_CARD("credit_card", "Credit card", KharchaColors.PayCreditCard, "Credit"),
+    UPI("upi", "UPI", KharchaColors.PayUpi, Icons.Rounded.AccountBalanceWallet),
+    CREDIT_CARD("credit_card", "Credit card", KharchaColors.PayCreditCard, Icons.Rounded.CreditCard, "Credit"),
     // Kept id "card": entries saved before credit cards were split out were debit-card or unknown card spends.
-    CARD("card", "Debit card", KharchaColors.PayCard, "Debit"),
-    CASH("cash", "Cash", KharchaColors.PayCash),
-    NETBANKING("netbanking", "Net banking", KharchaColors.PayNetBanking, "Net");
+    CARD("card", "Debit card", KharchaColors.PayCard, Icons.Rounded.CreditCard, "Debit"),
+    CASH("cash", "Cash", KharchaColors.PayCash, Icons.Rounded.Payments),
+    NETBANKING("netbanking", "Net banking", KharchaColors.PayNetBanking, Icons.Rounded.AccountBalance, "Net");
 
     companion object {
         fun fromId(id: String?): KharchaPaymentMethod =

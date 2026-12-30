@@ -25,14 +25,22 @@ android {
         }
     }
 
-    // One build only: smsSyncRelease (com.rupeeledger.app, reads bank SMS). The no-SMS "playStore"
-    // flavor and the debug builds were removed on request so Android Studio lists just this one.
+    // Two release builds, same package (com.rupeeledger.app):
+    //  - smsSync (default): reads bank SMS automatically.
+    //  - playStore: no SMS permissions/receiver — fallback if Google rejects the SMS declaration.
+    //    SMS features are gated at runtime on BuildConfig.ENABLE_SMS_SYNC; users still add entries
+    //    manually or by sharing a bank SMS into the app (the SEND intent in the main manifest).
+    // Debug builds are disabled below so Android Studio lists only the release variants.
     flavorDimensions += "distribution"
     productFlavors {
         create("smsSync") {
             dimension = "distribution"
             isDefault = true
             buildConfigField("boolean", "ENABLE_SMS_SYNC", "true")
+        }
+        create("playStore") {
+            dimension = "distribution"
+            buildConfigField("boolean", "ENABLE_SMS_SYNC", "false")
         }
     }
 
@@ -94,7 +102,8 @@ android {
     }
 }
 
-// Debug variants are switched off: only smsSyncRelease is built. To debug again, delete this block.
+// Debug variants are switched off: only the release variants (smsSyncRelease, playStoreRelease) are
+// built. To debug again, delete this block.
 androidComponents {
     beforeVariants(selector().withBuildType("debug")) { it.enable = false }
 }

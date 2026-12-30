@@ -124,8 +124,10 @@ class KharchaRepository @Inject constructor(
     /** The month that just ended, for the summary sent on the 1st. */
     suspend fun lastMonthSummary(): MonthlySummary.Summary = withContext(ioDispatcher) {
         val all = database.txDao().getAllOnce().map { it.toDomain() }
-        val budget = preferences.settings.first().monthlyBudget
-        MonthlySummary.compute(all, clock.currentMonth().minusMonths(1), clock.zoneId, budget)
+        val month = clock.currentMonth().minusMonths(1)
+        // Same income-based rule as the home card: last month's income × the spend-alert percent.
+        val budget = KharchaStats.incomeBasedBudget(all, month, preferences.settings.first().spendAlertPercent, clock.zoneId)
+        MonthlySummary.compute(all, month, clock.zoneId, budget)
     }
 
     suspend fun setMonthlySummary(enabled: Boolean) = preferences.setMonthlySummary(enabled)
